@@ -404,3 +404,8 @@
 - 关联：ADR / Issue / PR / 文档。
 - 测试结果：jest / lint / e2e / 手工 的通过情况。
 ```
+## 2027-01-01 — 发布 APK 使用应用名称
+- **范围**：[.github/workflows/ci.yml](../../.github/workflows/ci.yml)。
+- **描述**：GitHub Release 下载资产由通用的 `app-release.apk` 更名为带应用标识的 `GSYGithubApp.apk`，内部构建产物路径保持不变。
+- **关联**：Issue #156。
+- **测试结果**：已校验 release asset 名称与下载路径配置；未执行完整 Android 构建。
